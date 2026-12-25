@@ -2,11 +2,8 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
-    paths:
-      - "boards/*"
-      - "config/*"
-    tags-ignore:
-      - "*"
+    branches:
+      - "main"
 
 jobs:
   build:
